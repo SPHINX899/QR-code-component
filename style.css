@@ -1,0 +1,23 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   min-height: 93vh;
+   background-color: hsl(216, 15%, 48%);
+}
+.card{
+background-color:  hsl(0, 0%, 100%);
+width: 300px;
+padding: 15px;
+border-radius: 20px;
+text-align: center;
+box-shadow: 0 10px 20px black;
+
+
+
+}
+.card img{
+    width: 100%;
+    border-radius: 10px;
+}
+
